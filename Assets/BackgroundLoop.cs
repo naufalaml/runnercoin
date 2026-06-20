@@ -1,5 +1,5 @@
 using UnityEngine;
-
+//untuk background loop
 public class BackgroundLoop : MonoBehaviour
 {
     public float speed = 2f;
