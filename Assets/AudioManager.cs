@@ -6,12 +6,12 @@ public class AudioManager : MonoBehaviour
     public static AudioManager instance;
 
     [Header("Music Clips")]
-    public AudioClip menuMusic;     // drag musik menu ke sini
-    public AudioClip gameMusic;     // drag musik gameplay ke sini
+    public AudioClip menuMusic;     
+    public AudioClip gameMusic;     
 
     [Header("Audio Sources")]
-    public AudioSource musicSource; // untuk musik background
-    public AudioSource sfxSource;   // untuk efek suara
+    public AudioSource musicSource; 
+    public AudioSource sfxSource;  
 
     private const string MUSIC_VOL_KEY = "MusicVolume";
     private const string SFX_VOL_KEY = "SFXVolume";
@@ -27,7 +27,7 @@ public class AudioManager : MonoBehaviour
         }
 
         instance = this;
-        DontDestroyOnLoad(gameObject); // jangan hancurkan saat pindah scene
+        DontDestroyOnLoad(gameObject); 
 
         // dengarkan perpindahan scene
         SceneManager.sceneLoaded += OnSceneLoaded;
